@@ -1,1 +1,9 @@
-{"rewrites":[{"destination":"/index.html","source":"/(.*)"}]}
+{
+  "cleanUrls": true,
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
